@@ -54,5 +54,9 @@ off_hours: Free-verse poetry & late-night builds
 <br />
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/VishalNyk/VishalNyk/output/github-contribution-grid-snake-dark.svg" alt="Contribution Snake" width="100%" />
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/VishalNyk/VishalNyk/output/pacman-contribution-graph-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/VishalNyk/VishalNyk/output/pacman-contribution-graph.svg" />
+    <img alt="Pac-Man Contribution Graph" src="https://raw.githubusercontent.com/VishalNyk/VishalNyk/output/pacman-contribution-graph-dark.svg" width="100%" />
+  </picture>
 </div>
