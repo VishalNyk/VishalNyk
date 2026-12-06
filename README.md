@@ -32,8 +32,13 @@ off_hours: Free-verse poetry & late-night builds
 ![Next.js](https://img.shields.io/badge/Next.js-0E0F12?style=for-the-badge&logo=nextdotjs&logoColor=C9A978)
 ![Node.js](https://img.shields.io/badge/Node.js-0E0F12?style=for-the-badge&logo=nodedotjs&logoColor=C9A978)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0E0F12?style=for-the-badge&logo=postgresql&logoColor=C9A978)
+![Redis](https://img.shields.io/badge/Redis-0E0F12?style=for-the-badge&logo=redis&logoColor=C9A978)
+![Docker](https://img.shields.io/badge/Docker-0E0F12?style=for-the-badge&logo=docker&logoColor=C9A978)
 ![Supabase](https://img.shields.io/badge/Supabase-0E0F12?style=for-the-badge&logo=supabase&logoColor=C9A978)
 ![TailwindCSS](https://img.shields.io/badge/Tailwind_CSS-0E0F12?style=for-the-badge&logo=tailwindcss&logoColor=C9A978)
+![Git](https://img.shields.io/badge/Git-0E0F12?style=for-the-badge&logo=git&logoColor=C9A978)
+![Linux](https://img.shields.io/badge/Linux-0E0F12?style=for-the-badge&logo=linux&logoColor=C9A978)
+![AWS](https://img.shields.io/badge/AWS-0E0F12?style=for-the-badge&logo=amazonwebservices&logoColor=C9A978)
 
 </div>
 
